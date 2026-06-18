@@ -1,0 +1,11 @@
+CompileFlags:
+  Add:
+    - --target=x86_64-w64-windows-gnu
+    - -std=c++14
+    - -nobuiltininc
+    - -isystem
+    - C:/msys64/mingw64/include/c++/13.2.0
+    - -isystem
+    - C:/msys64/mingw64/include
+    - -isystem
+    - C:/msys64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include
